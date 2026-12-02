@@ -3,11 +3,13 @@
 from __future__ import annotations
 
 import json
+import os
 import tempfile
 import unittest
 from pathlib import Path
+from unittest.mock import MagicMock, patch
 
-from dashboard.dashboard import build_catalog, main, render_readme
+from dashboard.dashboard import build_catalog, github_counts, main, render_readme
 
 
 class DashboardTests(unittest.TestCase):
@@ -94,6 +96,21 @@ class DashboardTests(unittest.TestCase):
         self.assertEqual(catalog["totals"]["guides"], 0)
         self.assertEqual(catalog["totals"]["guide_coverage"], 0.0)
         self.assertIn("Complete exercise guide coverage", catalog["roadmap"][0]["title"])
+
+    def test_github_search_urls_encode_query_spaces(self) -> None:
+        response = MagicMock()
+        response.__enter__.return_value.read.return_value = b'{"total_count": 0, "items": []}'
+        with patch.dict(
+            os.environ,
+            {"GITHUB_ACTIONS": "true", "GITHUB_REPOSITORY": "example/project"},
+        ), patch("dashboard.dashboard.urllib.request.urlopen", return_value=response) as urlopen:
+            counts = github_counts({"repository_url": ""})
+
+        self.assertEqual(counts["open_issues"], 0)
+        self.assertEqual(counts["open_pull_requests"], 0)
+        self.assertEqual(urlopen.call_count, 2)
+        for request_call in urlopen.call_args_list:
+            self.assertNotIn(" ", request_call.args[0].full_url)
 
 
 if __name__ == "__main__":

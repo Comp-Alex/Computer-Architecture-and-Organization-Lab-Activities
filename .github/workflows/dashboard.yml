@@ -7,6 +7,8 @@ on:
 
 permissions:
   contents: write
+  issues: read
+  pull-requests: read
 
 concurrency:
   group: repository-dashboard-${{ github.ref }}
@@ -20,6 +22,8 @@ jobs:
     steps:
       - name: Check out the repository
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
 
       - name: Set up Python
         uses: actions/setup-python@v5
@@ -27,6 +31,8 @@ jobs:
           python-version: "3.12"
 
       - name: Generate dashboard documentation
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
         run: python dashboard/dashboard.py
 
       - name: Commit generated changes when needed

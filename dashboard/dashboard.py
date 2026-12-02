@@ -15,6 +15,7 @@ from collections import Counter
 from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
+from urllib.parse import urlencode
 
 
 SCRIPT_DIR = Path(__file__).resolve().parent
@@ -166,7 +167,8 @@ def github_counts(config: dict[str, Any]) -> dict[str, Any]:
     counts: dict[str, int | None] = {}
     issue_items = []
     for key, query in (("open_issues", "is:issue is:open"), ("open_pull_requests", "is:pr is:open")):
-        url = f"https://api.github.com/search/issues?q=repo:{repository}+{query}"
+        search_query = urlencode({"q": f"repo:{repository} {query}"})
+        url = f"https://api.github.com/search/issues?{search_query}"
         request = urllib.request.Request(url, headers=headers)
         try:
             with urllib.request.urlopen(request, timeout=10) as response:
@@ -756,7 +758,12 @@ def build_catalog(root: Path, config: dict[str, Any]) -> dict[str, Any]:
         for lesson in lessons
         for sample in lesson["samples"]
     )
-    roadmap = issues_or_todos
+    roadmap = build_roadmap(
+        lessons,
+        assembly_files,
+        sample_guide_count,
+        execution_harness_found,
+    ) + issues_or_todos
     complexity = {
         "source_files": len(source_files),
         "nonempty_code_lines": nonempty_code_lines,

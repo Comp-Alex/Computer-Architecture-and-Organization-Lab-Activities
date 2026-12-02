@@ -494,6 +494,31 @@
       "status": "ONGOING",
       "title": "Keep the lesson index in sync",
       "detail": "The analyzer currently discovers 7 lesson folders (through Lesson 7). Add new lesson folders, source files, and guides to have them indexed automatically."
+    },
+    {
+      "status": "TODO",
+      "title": "dashboard/dashboard.py:71",
+      "detail": "|FIXME)\\b\\s*[:\\-]?\\s*(.*)\", re.IGNORECASE)"
+    },
+    {
+      "status": "TODO",
+      "title": "dashboard/dashboard.py:720",
+      "detail": "[\"kind\"],"
+    },
+    {
+      "status": "TODO",
+      "title": "dashboard/dashboard.py:721",
+      "detail": "['path']}:{todo['line']}\","
+    },
+    {
+      "status": "TODO",
+      "title": "dashboard/dashboard.py:722",
+      "detail": "[\"text\"],"
+    },
+    {
+      "status": "TODO",
+      "title": "dashboard/dashboard.py:724",
+      "detail": "in todos"
     }
   ],
   "achievements": [
@@ -502,15 +527,285 @@
     "Cataloged **21 sample programs** alongside the exercises.",
     "Tracked **38 assembly source files** across the repository."
   ],
+  "repository": {
+    "available": true,
+    "total_commits": 132,
+    "commit_growth_30_days": -34,
+    "contributors": 2,
+    "branches": 4,
+    "repository_age_days": 96,
+    "last_commit": {
+      "hash": "2ce8c6d",
+      "author": "Alexander John Balagso",
+      "date": "2026-11-18",
+      "subject": "docs: update engineering journal 2026-11-18 9:45 AM Manila"
+    },
+    "commits_7_days": 0,
+    "commits_30_days": 48,
+    "most_modified_files": [
+      {
+        "path": ".github/engineering-activity-log.md",
+        "commits": 86
+      },
+      {
+        "path": "README.md",
+        "commits": 8
+      },
+      {
+        "path": "Lesson6/Exer16.README.md",
+        "commits": 8
+      },
+      {
+        "path": "Lesson6/Exer16.asm",
+        "commits": 8
+      },
+      {
+        "path": "Lesson1/README.md",
+        "commits": 7
+      }
+    ],
+    "most_active_folders": [
+      {
+        "path": "Lesson5",
+        "commits": 95
+      },
+      {
+        "path": ".github",
+        "commits": 86
+      },
+      {
+        "path": "Lesson3",
+        "commits": 74
+      },
+      {
+        "path": "Lesson6",
+        "commits": 70
+      },
+      {
+        "path": "Lesson4",
+        "commits": 59
+      }
+    ],
+    "most_active_day": "2026-10-07",
+    "most_active_month": "2026-10",
+    "active_folders_30_days": [
+      ".github"
+    ],
+    "recent_commits": [
+      {
+        "hash": "2ce8c6d",
+        "author": "Alexander John Balagso",
+        "date": "2026-11-18",
+        "subject": "docs: update engineering journal 2026-11-18 9:45 AM Manila"
+      },
+      {
+        "hash": "48ff470",
+        "author": "Alexander John Balagso",
+        "date": "2026-11-17",
+        "subject": "docs: update engineering journal 2026-11-18 1:45 AM Manila"
+      },
+      {
+        "hash": "159d379",
+        "author": "Alexander John Balagso",
+        "date": "2026-11-17",
+        "subject": "docs: update engineering journal 2026-11-18 5:45 PM Manila"
+      },
+      {
+        "hash": "0c91fcd",
+        "author": "Alexander John Balagso",
+        "date": "2026-11-17",
+        "subject": "docs: update engineering journal 2026-11-17 9:45 AM Manila"
+      },
+      {
+        "hash": "b4f0a41",
+        "author": "Alexander John Balagso",
+        "date": "2026-11-17",
+        "subject": "docs: update engineering journal 2026-11-17 1:45 AM Manila"
+      },
+      {
+        "hash": "6663ac9",
+        "author": "Alexander John Balagso",
+        "date": "2026-11-16",
+        "subject": "docs: update engineering journal 2026-11-17 5:45 PM Manila"
+      },
+      {
+        "hash": "b076c44",
+        "author": "Alexander John Balagso",
+        "date": "2026-11-16",
+        "subject": "docs: update engineering journal 2026-11-16 9:45 AM Manila"
+      },
+      {
+        "hash": "647d816",
+        "author": "Alexander John Balagso",
+        "date": "2026-11-15",
+        "subject": "docs: update engineering journal 2026-11-16 1:45 AM Manila"
+      }
+    ],
+    "recent_additions": [],
+    "recent_improvements": [
+      ".github/engineering-activity-log.md"
+    ],
+    "open_issues": 0,
+    "open_pull_requests": 0,
+    "open_issue_items": []
+  },
+  "development": {
+    "languages": [
+      {
+        "name": "Assembly",
+        "files": 38
+      },
+      {
+        "name": "Python",
+        "files": 2
+      },
+      {
+        "name": "CSS",
+        "files": 1
+      },
+      {
+        "name": "HTML",
+        "files": 1
+      },
+      {
+        "name": "JavaScript",
+        "files": 1
+      }
+    ],
+    "documentation": {
+      "markdown_files": 35,
+      "documented_modules": 7,
+      "total_modules": 7,
+      "coverage_percent": 100.0
+    },
+    "testing": {
+      "test_files": 2,
+      "coverage_report": false,
+      "coverage_percent": null
+    }
+  },
+  "project_intelligence": {
+    "project_types": [
+      "Educational / lab repository",
+      "Source-code project",
+      "Documentation repository"
+    ],
+    "frameworks": [
+      "ASP.NET",
+      "Django",
+      "FastAPI",
+      "Flask",
+      "React",
+      "Spring",
+      "Vue"
+    ],
+    "hardware_platforms": [
+      "8086 / x86",
+      "ARM",
+      "AVR",
+      "Arduino",
+      "Raspberry Pi"
+    ],
+    "libraries": []
+  },
+  "learning": {
+    "modules": [
+      {
+        "name": "Lesson 1",
+        "status": "Documented",
+        "evidence": "Lesson README and exercise guides are present."
+      },
+      {
+        "name": "Lesson 2",
+        "status": "Documented",
+        "evidence": "Lesson README and exercise guides are present."
+      },
+      {
+        "name": "Lesson 3",
+        "status": "Documented",
+        "evidence": "Lesson README and exercise guides are present."
+      },
+      {
+        "name": "Lesson 4",
+        "status": "Documented",
+        "evidence": "Lesson README and exercise guides are present."
+      },
+      {
+        "name": "Lesson 5",
+        "status": "Documented",
+        "evidence": "Lesson README and exercise guides are present."
+      },
+      {
+        "name": "Lesson 6",
+        "status": "Documented",
+        "evidence": "Lesson README and exercise guides are present."
+      },
+      {
+        "name": "Lesson 7",
+        "status": "Documented",
+        "evidence": "Lesson README and exercise guides are present."
+      }
+    ],
+    "documented_modules": [
+      "Lesson 1",
+      "Lesson 2",
+      "Lesson 3",
+      "Lesson 4",
+      "Lesson 5",
+      "Lesson 6",
+      "Lesson 7"
+    ],
+    "active_modules": []
+  },
+  "insights": {
+    "source_files": 43,
+    "nonempty_code_lines": 3841,
+    "top_level_directories": 11,
+    "lesson_modules": 7,
+    "maturity": "Growing",
+    "maturity_basis": "Heuristic based on project commit, contributor, and module counts."
+  },
+  "todos": [
+    {
+      "kind": "TODO",
+      "path": "dashboard/dashboard.py",
+      "line": "71",
+      "text": "|FIXME)\\b\\s*[:\\-]?\\s*(.*)\", re.IGNORECASE)"
+    },
+    {
+      "kind": "TODO",
+      "path": "dashboard/dashboard.py",
+      "line": "720",
+      "text": "[\"kind\"],"
+    },
+    {
+      "kind": "TODO",
+      "path": "dashboard/dashboard.py",
+      "line": "721",
+      "text": "['path']}:{todo['line']}\","
+    },
+    {
+      "kind": "TODO",
+      "path": "dashboard/dashboard.py",
+      "line": "722",
+      "text": "[\"text\"],"
+    },
+    {
+      "kind": "TODO",
+      "path": "dashboard/dashboard.py",
+      "line": "724",
+      "text": "in todos"
+    }
+  ],
   "totals": {
-    "files": 80,
+    "files": 82,
     "source_files": 43,
     "lessons": 7,
     "exercises": 17,
     "assembly_files": 38,
     "samples": 21,
     "guides": 17,
-    "markdown_files": 34,
+    "markdown_files": 35,
     "guide_coverage": 100.0
   },
   "file_types": [
@@ -522,7 +817,7 @@
     {
       "extension": ".md",
       "label": "Markdown",
-      "count": 34
+      "count": 35
     },
     {
       "extension": ".py",
@@ -557,6 +852,11 @@
     {
       "extension": ".yml",
       "label": "YAML",
+      "count": 1
+    },
+    {
+      "extension": "[no extension]",
+      "label": "No extension",
       "count": 1
     }
   ]

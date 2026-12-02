@@ -18,7 +18,7 @@ This portfolio dashboard is generated from the repository's actual folders, sour
 
 | Repository measure | Current total |
 | --- | ---: |
-| Files analyzed | 80 |
+| Files analyzed | 82 |
 | Lesson folders | 7 |
 | Numbered exercises | 17 |
 | Assembly source files | 38 |
@@ -32,7 +32,7 @@ File counts are derived from the current working tree. The generated README and 
 | Type | Files |
 | --- | ---: |
 | Assembly (`.asm`) | 38 |
-| Markdown (`.md`) | 34 |
+| Markdown (`.md`) | 35 |
 | Python (`.py`) | 2 |
 | CSS (`.css`) | 1 |
 | HTML (`.html`) | 1 |
@@ -40,6 +40,7 @@ File counts are derived from the current working tree. The generated README and 
 | JSON (`.json`) | 1 |
 | SVG (`.svg`) | 1 |
 | YAML (`.yml`) | 1 |
+| No extension (`[no extension]`) | 1 |
 
 ## Architecture topics
 
@@ -66,6 +67,11 @@ These next steps are automatically selected from repository evidence, such as un
 - **NEXT · Validate programs in a DOS-compatible environment** — Add reproducible TASM/DOSBox smoke checks for the 38 assembly sources. The current material describes manual assembly and execution rather than an automated run harness.
 - **NEXT · Add context for sample programs** — Add brief purpose and learning-outcome notes for 20 sample assembly programs without dedicated guides; lesson-level notes currently provide the shared context.
 - **ONGOING · Keep the lesson index in sync** — The analyzer currently discovers 7 lesson folders (through Lesson 7). Add new lesson folders, source files, and guides to have them indexed automatically.
+- **TODO · dashboard/dashboard.py:71** — |FIXME)\b\s*[:\-]?\s*(.*)", re.IGNORECASE)
+- **TODO · dashboard/dashboard.py:720** — ["kind"],
+- **TODO · dashboard/dashboard.py:721** — ['path']}:{todo['line']}",
+- **TODO · dashboard/dashboard.py:722** — ["text"],
+- **TODO · dashboard/dashboard.py:724** — in todos
 
 ## Lesson and activity index
 
