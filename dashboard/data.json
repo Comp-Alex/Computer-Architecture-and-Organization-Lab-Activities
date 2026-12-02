@@ -529,18 +529,18 @@
   ],
   "repository": {
     "available": true,
-    "total_commits": 132,
-    "commit_growth_30_days": -34,
+    "total_commits": 93,
+    "commit_growth_30_days": 5,
     "contributors": 2,
-    "branches": 4,
+    "branches": 3,
     "repository_age_days": 96,
     "last_commit": {
-      "hash": "2ce8c6d",
-      "author": "Alexander John Balagso",
-      "date": "2026-11-18",
-      "subject": "docs: update engineering journal 2026-11-18 9:45 AM Manila"
+      "hash": "7473264",
+      "author": "Alex",
+      "date": "2026-12-02",
+      "subject": "docs: update dashboard and README with new file counts and TODOs"
     },
-    "commits_7_days": 0,
+    "commits_7_days": 1,
     "commits_30_days": 48,
     "most_modified_files": [
       {
@@ -549,49 +549,58 @@
       },
       {
         "path": "README.md",
-        "commits": 8
+        "commits": 4
       },
       {
-        "path": "Lesson6/Exer16.README.md",
-        "commits": 8
+        "path": "dashboard/dashboard.py",
+        "commits": 3
       },
       {
-        "path": "Lesson6/Exer16.asm",
-        "commits": 8
+        "path": ".github/workflows/dashboard.yml",
+        "commits": 2
       },
       {
-        "path": "Lesson1/README.md",
-        "commits": 7
+        "path": "dashboard/data.json",
+        "commits": 2
       }
     ],
     "most_active_folders": [
-      {
-        "path": "Lesson5",
-        "commits": 95
-      },
       {
         "path": ".github",
         "commits": 86
       },
       {
+        "path": "Lesson5",
+        "commits": 21
+      },
+      {
         "path": "Lesson3",
-        "commits": 74
+        "commits": 17
       },
       {
         "path": "Lesson6",
-        "commits": 70
+        "commits": 15
       },
       {
-        "path": "Lesson4",
-        "commits": 59
+        "path": "dashboard",
+        "commits": 14
       }
     ],
-    "most_active_day": "2026-10-07",
-    "most_active_month": "2026-10",
+    "most_active_day": "2026-11-17",
+    "most_active_month": "2026-11",
     "active_folders_30_days": [
-      ".github"
+      ".",
+      ".github",
+      ".github/workflows",
+      "dashboard"
     ],
     "recent_commits": [
+      {
+        "hash": "7473264",
+        "author": "Alex",
+        "date": "2026-12-02",
+        "subject": "docs: update dashboard and README with new file counts and TODOs"
+      },
       {
         "hash": "2ce8c6d",
         "author": "Alexander John Balagso",
@@ -633,17 +642,16 @@
         "author": "Alexander John Balagso",
         "date": "2026-11-16",
         "subject": "docs: update engineering journal 2026-11-16 9:45 AM Manila"
-      },
-      {
-        "hash": "647d816",
-        "author": "Alexander John Balagso",
-        "date": "2026-11-15",
-        "subject": "docs: update engineering journal 2026-11-16 1:45 AM Manila"
       }
     ],
     "recent_additions": [],
     "recent_improvements": [
-      ".github/engineering-activity-log.md"
+      ".github/engineering-activity-log.md",
+      ".github/workflows/dashboard.yml",
+      "README.md",
+      "dashboard/dashboard.py",
+      "dashboard/data.json",
+      "dashboard/test_dashboard.py"
     ],
     "open_issues": 0,
     "open_pull_requests": 0,
@@ -760,7 +768,7 @@
   "insights": {
     "source_files": 43,
     "nonempty_code_lines": 3841,
-    "top_level_directories": 11,
+    "top_level_directories": 10,
     "lesson_modules": 7,
     "maturity": "Growing",
     "maturity_basis": "Heuristic based on project commit, contributor, and module counts."
