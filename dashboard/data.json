@@ -529,19 +529,19 @@
   ],
   "repository": {
     "available": true,
-    "total_commits": 93,
-    "commit_growth_30_days": 5,
-    "contributors": 2,
+    "total_commits": 94,
+    "commit_growth_30_days": 2,
+    "contributors": 3,
     "branches": 3,
-    "repository_age_days": 96,
+    "repository_age_days": 97,
     "last_commit": {
-      "hash": "7473264",
-      "author": "Alex",
-      "date": "2026-12-02",
-      "subject": "docs: update dashboard and README with new file counts and TODOs"
+      "hash": "d060e23",
+      "author": "Comp-Alex",
+      "date": "2026-12-03",
+      "subject": "ci: attribute dashboard updates to Comp-Alex"
     },
-    "commits_7_days": 1,
-    "commits_30_days": 48,
+    "commits_7_days": 2,
+    "commits_30_days": 47,
     "most_modified_files": [
       {
         "path": ".github/engineering-activity-log.md",
@@ -552,12 +552,12 @@
         "commits": 4
       },
       {
-        "path": "dashboard/dashboard.py",
+        "path": ".github/workflows/dashboard.yml",
         "commits": 3
       },
       {
-        "path": ".github/workflows/dashboard.yml",
-        "commits": 2
+        "path": "dashboard/dashboard.py",
+        "commits": 3
       },
       {
         "path": "dashboard/data.json",
@@ -595,6 +595,12 @@
       "dashboard"
     ],
     "recent_commits": [
+      {
+        "hash": "d060e23",
+        "author": "Comp-Alex",
+        "date": "2026-12-03",
+        "subject": "ci: attribute dashboard updates to Comp-Alex"
+      },
       {
         "hash": "7473264",
         "author": "Alex",
@@ -636,12 +642,6 @@
         "author": "Alexander John Balagso",
         "date": "2026-11-16",
         "subject": "docs: update engineering journal 2026-11-17 5:45 PM Manila"
-      },
-      {
-        "hash": "b076c44",
-        "author": "Alexander John Balagso",
-        "date": "2026-11-16",
-        "subject": "docs: update engineering journal 2026-11-16 9:45 AM Manila"
       }
     ],
     "recent_additions": [],
