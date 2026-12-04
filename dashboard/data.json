@@ -529,23 +529,23 @@
   ],
   "repository": {
     "available": true,
-    "total_commits": 94,
+    "total_commits": 98,
     "commit_growth_30_days": 2,
     "contributors": 3,
     "branches": 3,
-    "repository_age_days": 97,
+    "repository_age_days": 98,
     "last_commit": {
-      "hash": "d060e23",
-      "author": "Comp-Alex",
+      "hash": "7b865b0",
+      "author": "Alexander John Balagso",
       "date": "2026-12-03",
-      "subject": "ci: attribute dashboard updates to Comp-Alex"
+      "subject": "docs: update engineering journal 2026-12-04 1:45 AM Manila"
     },
-    "commits_7_days": 2,
-    "commits_30_days": 47,
+    "commits_7_days": 6,
+    "commits_30_days": 49,
     "most_modified_files": [
       {
         "path": ".github/engineering-activity-log.md",
-        "commits": 86
+        "commits": 88
       },
       {
         "path": "README.md",
@@ -567,7 +567,7 @@
     "most_active_folders": [
       {
         "path": ".github",
-        "commits": 86
+        "commits": 88
       },
       {
         "path": "Lesson5",
@@ -586,7 +586,7 @@
         "commits": 14
       }
     ],
-    "most_active_day": "2026-11-17",
+    "most_active_day": "2026-12-03",
     "most_active_month": "2026-11",
     "active_folders_30_days": [
       ".",
@@ -595,6 +595,30 @@
       "dashboard"
     ],
     "recent_commits": [
+      {
+        "hash": "7b865b0",
+        "author": "Alexander John Balagso",
+        "date": "2026-12-03",
+        "subject": "docs: update engineering journal 2026-12-04 1:45 AM Manila"
+      },
+      {
+        "hash": "5d63315",
+        "author": "Alexander John Balagso",
+        "date": "2026-12-03",
+        "subject": "docs: update engineering journal 2026-12-03 9:48 PM Manila"
+      },
+      {
+        "hash": "a91c390",
+        "author": "Comp-Alex",
+        "date": "2026-12-03",
+        "subject": "test: verify scheduled automation attribution"
+      },
+      {
+        "hash": "3f3494c",
+        "author": "Comp-Alex",
+        "date": "2026-12-03",
+        "subject": "test: verify contribution attribution"
+      },
       {
         "hash": "d060e23",
         "author": "Comp-Alex",
@@ -618,30 +642,6 @@
         "author": "Alexander John Balagso",
         "date": "2026-11-17",
         "subject": "docs: update engineering journal 2026-11-18 1:45 AM Manila"
-      },
-      {
-        "hash": "159d379",
-        "author": "Alexander John Balagso",
-        "date": "2026-11-17",
-        "subject": "docs: update engineering journal 2026-11-18 5:45 PM Manila"
-      },
-      {
-        "hash": "0c91fcd",
-        "author": "Alexander John Balagso",
-        "date": "2026-11-17",
-        "subject": "docs: update engineering journal 2026-11-17 9:45 AM Manila"
-      },
-      {
-        "hash": "b4f0a41",
-        "author": "Alexander John Balagso",
-        "date": "2026-11-17",
-        "subject": "docs: update engineering journal 2026-11-17 1:45 AM Manila"
-      },
-      {
-        "hash": "6663ac9",
-        "author": "Alexander John Balagso",
-        "date": "2026-11-16",
-        "subject": "docs: update engineering journal 2026-11-17 5:45 PM Manila"
       }
     ],
     "recent_additions": [],
