@@ -529,23 +529,23 @@
   ],
   "repository": {
     "available": true,
-    "total_commits": 98,
-    "commit_growth_30_days": 2,
+    "total_commits": 101,
+    "commit_growth_30_days": -1,
     "contributors": 3,
     "branches": 3,
-    "repository_age_days": 98,
+    "repository_age_days": 99,
     "last_commit": {
-      "hash": "7b865b0",
+      "hash": "db548f0",
       "author": "Alexander John Balagso",
-      "date": "2026-12-03",
-      "subject": "docs: update engineering journal 2026-12-04 1:45 AM Manila"
+      "date": "2026-12-05",
+      "subject": "docs: update engineering journal 2026-12-05 1:45 AM Manila"
     },
-    "commits_7_days": 6,
+    "commits_7_days": 9,
     "commits_30_days": 49,
     "most_modified_files": [
       {
         "path": ".github/engineering-activity-log.md",
-        "commits": 88
+        "commits": 91
       },
       {
         "path": "README.md",
@@ -567,7 +567,7 @@
     "most_active_folders": [
       {
         "path": ".github",
-        "commits": 88
+        "commits": 91
       },
       {
         "path": "Lesson5",
@@ -595,6 +595,24 @@
       "dashboard"
     ],
     "recent_commits": [
+      {
+        "hash": "db548f0",
+        "author": "Alexander John Balagso",
+        "date": "2026-12-05",
+        "subject": "docs: update engineering journal 2026-12-05 1:45 AM Manila"
+      },
+      {
+        "hash": "17687f4",
+        "author": "Alexander John Balagso",
+        "date": "2026-12-04",
+        "subject": "docs: update engineering journal 2026-12-05 5:45 PM Manila"
+      },
+      {
+        "hash": "dc811fd",
+        "author": "Alexander John Balagso",
+        "date": "2026-12-04",
+        "subject": "docs: update engineering journal 2026-12-04 9:45 AM Manila"
+      },
       {
         "hash": "7b865b0",
         "author": "Alexander John Balagso",
@@ -624,34 +642,12 @@
         "author": "Comp-Alex",
         "date": "2026-12-03",
         "subject": "ci: attribute dashboard updates to Comp-Alex"
-      },
-      {
-        "hash": "7473264",
-        "author": "Alex",
-        "date": "2026-12-02",
-        "subject": "docs: update dashboard and README with new file counts and TODOs"
-      },
-      {
-        "hash": "2ce8c6d",
-        "author": "Alexander John Balagso",
-        "date": "2026-11-18",
-        "subject": "docs: update engineering journal 2026-11-18 9:45 AM Manila"
-      },
-      {
-        "hash": "48ff470",
-        "author": "Alexander John Balagso",
-        "date": "2026-11-17",
-        "subject": "docs: update engineering journal 2026-11-18 1:45 AM Manila"
       }
     ],
     "recent_additions": [],
     "recent_improvements": [
       ".github/engineering-activity-log.md",
-      ".github/workflows/dashboard.yml",
-      "README.md",
-      "dashboard/dashboard.py",
-      "dashboard/data.json",
-      "dashboard/test_dashboard.py"
+      ".github/workflows/dashboard.yml"
     ],
     "open_issues": 0,
     "open_pull_requests": 0,
@@ -770,7 +766,7 @@
     "nonempty_code_lines": 3841,
     "top_level_directories": 10,
     "lesson_modules": 7,
-    "maturity": "Growing",
+    "maturity": "Established",
     "maturity_basis": "Heuristic based on project commit, contributor, and module counts."
   },
   "todos": [
