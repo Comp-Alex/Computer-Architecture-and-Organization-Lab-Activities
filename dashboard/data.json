@@ -529,23 +529,23 @@
   ],
   "repository": {
     "available": true,
-    "total_commits": 101,
-    "commit_growth_30_days": -1,
+    "total_commits": 104,
+    "commit_growth_30_days": -3,
     "contributors": 3,
     "branches": 3,
-    "repository_age_days": 99,
+    "repository_age_days": 100,
     "last_commit": {
-      "hash": "db548f0",
+      "hash": "169391f",
       "author": "Alexander John Balagso",
       "date": "2026-12-05",
-      "subject": "docs: update engineering journal 2026-12-05 1:45 AM Manila"
+      "subject": "docs: update engineering journal 2026-12-06 1:45 AM Manila"
     },
-    "commits_7_days": 9,
+    "commits_7_days": 12,
     "commits_30_days": 49,
     "most_modified_files": [
       {
         "path": ".github/engineering-activity-log.md",
-        "commits": 91
+        "commits": 94
       },
       {
         "path": "README.md",
@@ -567,7 +567,7 @@
     "most_active_folders": [
       {
         "path": ".github",
-        "commits": 91
+        "commits": 94
       },
       {
         "path": "Lesson5",
@@ -595,6 +595,24 @@
       "dashboard"
     ],
     "recent_commits": [
+      {
+        "hash": "169391f",
+        "author": "Alexander John Balagso",
+        "date": "2026-12-05",
+        "subject": "docs: update engineering journal 2026-12-06 1:45 AM Manila"
+      },
+      {
+        "hash": "ae30795",
+        "author": "Alexander John Balagso",
+        "date": "2026-12-05",
+        "subject": "docs: update engineering journal 2026-12-06 5:45 PM Manila"
+      },
+      {
+        "hash": "031230b",
+        "author": "Alexander John Balagso",
+        "date": "2026-12-05",
+        "subject": "docs: update engineering journal 2026-12-05 9:45 AM Manila"
+      },
       {
         "hash": "db548f0",
         "author": "Alexander John Balagso",
@@ -624,30 +642,11 @@
         "author": "Alexander John Balagso",
         "date": "2026-12-03",
         "subject": "docs: update engineering journal 2026-12-03 9:48 PM Manila"
-      },
-      {
-        "hash": "a91c390",
-        "author": "Comp-Alex",
-        "date": "2026-12-03",
-        "subject": "test: verify scheduled automation attribution"
-      },
-      {
-        "hash": "3f3494c",
-        "author": "Comp-Alex",
-        "date": "2026-12-03",
-        "subject": "test: verify contribution attribution"
-      },
-      {
-        "hash": "d060e23",
-        "author": "Comp-Alex",
-        "date": "2026-12-03",
-        "subject": "ci: attribute dashboard updates to Comp-Alex"
       }
     ],
     "recent_additions": [],
     "recent_improvements": [
-      ".github/engineering-activity-log.md",
-      ".github/workflows/dashboard.yml"
+      ".github/engineering-activity-log.md"
     ],
     "open_issues": 0,
     "open_pull_requests": 0,
