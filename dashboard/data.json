@@ -529,23 +529,23 @@
   ],
   "repository": {
     "available": true,
-    "total_commits": 119,
-    "commit_growth_30_days": -19,
+    "total_commits": 122,
+    "commit_growth_30_days": -22,
     "contributors": 3,
     "branches": 3,
-    "repository_age_days": 105,
+    "repository_age_days": 106,
     "last_commit": {
-      "hash": "60e6924",
+      "hash": "86519db",
       "author": "Alexander John Balagso",
-      "date": "2026-12-11",
-      "subject": "docs: update engineering journal 2026-12-11 1:45 AM Manila"
+      "date": "2026-12-12",
+      "subject": "docs: update engineering journal 2026-12-12 1:45 AM Manila"
     },
     "commits_7_days": 20,
     "commits_30_days": 48,
     "most_modified_files": [
       {
         "path": ".github/engineering-activity-log.md",
-        "commits": 109
+        "commits": 112
       },
       {
         "path": "README.md",
@@ -567,7 +567,7 @@
     "most_active_folders": [
       {
         "path": ".github",
-        "commits": 109
+        "commits": 112
       },
       {
         "path": "Lesson5",
@@ -595,6 +595,24 @@
       "dashboard"
     ],
     "recent_commits": [
+      {
+        "hash": "86519db",
+        "author": "Alexander John Balagso",
+        "date": "2026-12-12",
+        "subject": "docs: update engineering journal 2026-12-12 1:45 AM Manila"
+      },
+      {
+        "hash": "b7dae81",
+        "author": "Alexander John Balagso",
+        "date": "2026-12-12",
+        "subject": "docs: update engineering journal 2026-12-12 5:45 PM Manila"
+      },
+      {
+        "hash": "d5bd836",
+        "author": "Alexander John Balagso",
+        "date": "2026-12-11",
+        "subject": "docs: update engineering journal 2026-12-12 9:45 AM Manila"
+      },
       {
         "hash": "60e6924",
         "author": "Alexander John Balagso",
@@ -624,24 +642,6 @@
         "author": "Alexander John Balagso",
         "date": "2026-12-10",
         "subject": "docs: update engineering journal 2026-12-10 5:45 PM Manila"
-      },
-      {
-        "hash": "596e862",
-        "author": "Alexander John Balagso",
-        "date": "2026-12-09",
-        "subject": "docs: update engineering journal 2026-12-09 9:45 AM Manila"
-      },
-      {
-        "hash": "5b3ed08",
-        "author": "Alexander John Balagso",
-        "date": "2026-12-09",
-        "subject": "docs: update engineering journal 2026-12-09 1:45 AM Manila"
-      },
-      {
-        "hash": "ee2f1d9",
-        "author": "Alexander John Balagso",
-        "date": "2026-12-08",
-        "subject": "docs: update engineering journal 2026-12-09 5:45 PM Manila"
       }
     ],
     "recent_additions": [],
